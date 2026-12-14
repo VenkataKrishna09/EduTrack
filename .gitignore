@@ -1,3 +1,14 @@
 node_modules
 dist
 .env
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Supabase temporary files
+supabase/.temp/
